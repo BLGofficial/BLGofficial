@@ -1,195 +1,410 @@
-# Blagovest Kisov
+Blagovest Kisov
 
-> **Multi-domain builder** at the intersection of AI, full-stack development, and music production.  
-> *Founder & CEO of XYP3RN* | *Recording artist (X3LIUS)* | *AI systems architect*
+Creative Technologist · AI Systems Architect · Full-Stack Engineer ·
+Music Producer
 
----
+Building at the intersection of art, software, artificial
+intelligence, and audio technology.
 
-## ⚡ About Me
+Founder of XYP3RN · Recording Artist X3LIUS · Founder of
+HyperionSound
 
-I'm a **full-stack engineer and AI architect** building at the convergence of music, technology, and artificial intelligence. Over the past decade, I've:
+GitHub · XYP3RN
+· Spotify
 
-- 🎵 Built a **10-year independent music career** with 32+ releases distributed across 100+ countries
-- 💻 Engineered **production-grade applications** using Next.js, TypeScript, and Supabase
-- 🤖 Architected **multi-agent AI systems** replacing traditional team structures
-- 🏢 Founded **3 ventures** spanning records, technology, and artist development
-- 🎛️ Developed **professional audio tools** (TRACE AI Mix Analysis VST3/AU plugin)
+Plovdiv, Bulgaria · Working across English and Bulgarian
 
-**Based in:** Plovdiv, Bulgaria | **Languages:** Bulgarian (native), English (fluent)
+</div>
 
----
+────────
 
-## 🛠 Tech Stack
+Profile
 
-### Frontend & Full-Stack
-```
-Next.js 14 • React 18 • TypeScript • Tailwind CSS
-React Native/Expo • Vite • React Query
-Vercel CI/CD • GitHub
-```
+I’m Blagovest Kisov — a multidisciplinary creative technologist
+working across software engineering, AI systems, music production, audio
+technology, digital products, and research.
 
-### Backend & Data
-```
-Supabase / PostgreSQL
-NestJS • Node.js • Serverless Functions
-API Design & Integration
-```
+My work combines hands-on creative practice with systems architecture:
+designing and building software, developing AI-assisted production
+workflows, engineering reusable knowledge systems, and turning creative
+concepts into practical products.
 
-### AI & Machine Learning
-```
-Claude (Projects + Code) • LLM Orchestration
-Suno.ai • Midjourney • DALL-E • Stable Diffusion
-RVC • ElevenLabs • LALAL.AI • Google Colab
-Multi-agent System Architecture
-```
+I operate through three connected but distinct identities:
 
-### Music Production & Audio
-```
-FL Studio (Expert-level DAW)
-Mixing & Mastering (Professional-grade)
-VST3/AU Plugin Development
-Audio Signal Processing
-```
+────────
 
----
+Identity                            Focus
 
-## 📦 Featured Projects
+────────
 
-### 🌐 Web Applications
+Blagovest Kisov / Blago         Principal, developer, entrepreneur,
+creative technologist, and
+decision-maker.
 
-**XYP3RN Prompt Vault**  
-Production-deployed full-stack app with intelligent AI prompt library and dark gold aesthetic.
-- *Stack:* Next.js 14 • TypeScript • Supabase • Vercel
-- [Live](https://xyp3rn.com)
+X3LIUS                          Musical artist, rapper, songwriter,
+producer, mixing engineer, and
+mastering engineer.
 
-**X3LIUS Artist Catalog**  
-Spotify-integrated music catalog with oEmbed embeds, responsive design, and SEO optimization across 6 streaming platforms.
-- *Tech:* React • TypeScript • API Integration • Responsive Design
+XYP3RN                          Technology, music-business, intellectual-property, and product-development ecosystem.
 
-**XYP3RN Webstore**  
-Full redesign: Webflow template → React 18 + TypeScript + Vite + Tailwind (73 files).
-- Enforced Brand Kit 2026 (exact design tokens & color precision)
-- Production-ready component library
+XYP3RN is an extensible technology and music ecosystem—not simply an
+artist brand. X3LIUS is the artist identity, not the name of every
+technical product.
 
-**Music Analysis → Suno Prompt Generator**  
-Single-file HTML/CSS/JS tool converting audio analysis into production-ready Suno.ai prompts with integrated refinement interface.
+What I Build
 
-### 🤖 AI & Agent Systems
+• AI and agentic systems — multi-agent orchestration, context
+engineering, retrieval systems, tool integration, evaluation, and
+workflow automation.
+• Full-stack products — web applications, developer tools, SaaS
+foundations, APIs, data systems, and interactive interfaces.
+• Music and audio technology — production tools, audio analysis,
+DSP concepts, plugin architecture, DAW integrations, and automated
+workflows.
+• Creative systems — songwriting workflows, artist-DNA
+frameworks, music-video direction, prompt systems, and visual
+product experiences.
+• Digital heritage and research — evidence-led historical
+research, architectural documentation, and digital reconstruction.
+• Product and brand architecture — product strategy, identity
+systems, design systems, and digital experiences.
 
-**34-Agent Claude Code Workspace**  
-Operational AI infrastructure across 7 departments replacing 5–10 person team:
-- **Engineering** — Code generation, architecture, debugging
-- **Product** — Feature scoping, roadmap planning
-- **Marketing** — Content strategy, positioning, campaigns
-- **Design** — Brand systems, asset generation, UI/UX
-- **Studio Operations** — Music workflow automation, release coordination
-- **Project Management** — Task tracking, dependency mapping
-- **Testing & QA** — Validation, edge case exploration
+My approach is systems-first and implementation-oriented: understand the
+problem, define the architecture, build the working system, and validate
+the result.
 
-Structured with AGENTS.md index and 24,000-word knowledge base.
+────────
 
-**AXIOM Branded AI Assistant**  
-Claude API + React UI for XYP3RN operational automation with custom system prompts and team deployment.
+Technology
 
-**SEO & PR Claude Project**  
-15,000-word system prompt + 24,000-word knowledge base:
-- Schema.org JSON-LD implementation
-- hreflang & multi-region SEO strategy
-- Knowledge Panel optimization
-- 100-keyword SEO strategy
+Software Engineering
 
-### 🎵 Music Projects (X3LIUS)
+TypeScript
+JavaScript
+Python
+React
+Next.js
+Node.js
 
-**Discography**
-- **Pure Gold** (2020) — Debut album
-- **Limitless** (2022) — Album
-- **Sol Invictus** (2023) — EP
-- **32+ tracked releases** across major platforms
+• Frontend: React, Next.js, TypeScript, JavaScript, Vite, Tailwind
+CSS.
+• Backend: Node.js, APIs, serverless functions, application
+architecture.
+• Data: PostgreSQL, SQL, Supabase.
+• Delivery: Git, GitHub, Vercel, CI/CD, deployment workflows.
+• Engineering priorities: modularity, maintainability, security,
+performance, and clear interface contracts.
 
-**Production Signature**  
-Acoustic guitar + trap/drill/grime fusion. Sharp, aggressive lyricism with themes of ambition, persistence, and identity. Suno.ai voice configurations optimized for French drill + trap drill specialization.
+AI and Intelligent Systems
 
-**Global Reach**  
-100+ countries | Spotify • Apple Music • SoundCloud • Tidal • Deezer • YouTube
+• LLM application architecture and model orchestration.
+• Agentic workflows and multi-agent systems.
+• Prompt engineering, prompt compilers, and reusable prompt
+architectures.
+• Context engineering, retrieval-augmented generation (RAG), and
+knowledge systems.
+• Tool calling, MCP integrations, memory, and workflow automation.
+• Source validation, contradiction detection, evaluation, and
+token-aware context assembly.
+• Local and cloud inference workflows.
 
-### 🎨 Business Systems
+Tools and platforms used across projects include Claude, Claude Code,
+Google AI Studio, Google Antigravity, Colab, Groq/GroqCloud, and model
+APIs. Specific providers and model versions are selected according to
+each project’s requirements.
 
-**Brand Kit 2026**  
-Complete visual identity system with design tokens, typography, component library.
-- Studio Black (#080808) • XYP3RN Gold (#FACD68) • Cloud (#E8E8E8)
-- 11-page brand guidelines
+Music and Audio Technology
 
-**Content Systems**  
-14-day editorial calendar, 30-day content grids, "The Convergence Architect" persona framework, multi-platform biography package.
+• FL Studio and DAW-centered production workflows.
+• Recording, vocal engineering, mixing, and mastering.
+• Audio signal processing, EQ, dynamics, stereo imaging, and loudness
+control.
+• VST plugin concepts, audio analysis, and plugin interoperability.
+• AI-assisted songwriting, music generation, and artist-DNA
+development.
+• DAW automation and agent-driven production research.
 
-**Music Industry Operations**  
-PRO registration, global distribution infrastructure, 6+ artist roster management, professional release coordination.
+Infrastructure and Product Engineering
 
----
+• Supabase and PostgreSQL.
+• Vercel and GitHub.
+• API design and integration.
+• Authentication and authorization.
+• Responsive UI/UX and design systems.
+• Local-first application architecture and knowledge infrastructure.
 
-## 🧠 Core Competencies
+────────
 
-| Category | Expertise |
-|----------|-----------|
-| **Full-Stack Development** | Concept → Production deployment • Systems architecture • API design • DB optimization |
-| **AI & Machine Learning** | LLM orchestration • Multi-agent systems • Prompt engineering at scale • Vision tools mastery |
-| **Music Production & Audio** | DAW mastery (FL Studio) • Mixing/mastering • Production across trap/drill/grime/acoustic-hybrid • Voice engineering & cloning |
-| **Business & Product** | Startup operations • Product positioning • Brand architecture • Artist development • Global distribution |
-| **DevOps & Infrastructure** | CI/CD pipelines • Serverless deployment • Monitoring • GitHub automation |
+Selected Projects and R&D
 
----
+The projects below represent the wider XYP3RN ecosystem. Their
+descriptions distinguish established architectural direction from active
+implementation and product development.
 
-## 📊 By The Numbers
+AI, Agents, and Knowledge Infrastructure
 
-| Metric | Value |
-|--------|-------|
-| **Music Distribution** | 100+ countries |
-| **Tracked Releases** | 32+ |
-| **Label Roster** | 6+ artists |
-| **Agent Workspace** | 34 agents / 7 departments |
-| **Production Apps** | 5+ live deployments |
-| **Documentation Depth** | 15,000–24,000 word prompts |
-| **Career Span** | 10 years (2016–2026) |
+XYP3RN Agentic OS
 
----
+A private, modular operating environment for research, creative
+production, software development, and music operations.
 
-## 🎯 Currently Building
+Architectural direction
 
-**TRACE AI Mix Analysis Plugin** *(Q3 2026 Early Access, $39 entry)*  
-VST3/AU plugin integrating real-time AI analysis with professional audio workflows. Combines music production expertise + ML + full-stack engineering.
+• Obsidian-first knowledge architecture,
+with the Vault as the source of truth.
+• Local-first runtime and minimal
+runtime database.
+• Existing UI-xyp3rn retained as the primary
+interface.
+• Migration path from xyp3rn-os-2.
+• Explicit execution,
+controlled permissions, comprehensive logging, and no silent
+overwrites.
+• Modular agents, retrieval, orchestration, and persistent
+project records.
 
-**X3LIUS Global Distribution**  
-Completing streaming infrastructure across all major platforms with branded embed systems and oEmbed integration.
+Related repositories
 
-**Suno.ai Voice Architecture**  
-Perfecting X3LIUS voice configurations for French drill + trap drill hybrid production with integrated voice cloning.
+• XYP3RN Operation System
+• XYP3RN OS 2
+• UI-xyp3rn
 
----
+XYP3RN Intelligence Engine
 
-## 💡 Philosophy
+A structured intelligence and context layer designed to make agent
+workflows more reliable, traceable, and evidence-aware.
 
-**Build with precision. Ship with velocity. Own completely.**
+The completed Phase 2 implementation includes seven core contracts:
 
-- **Learn by doing** — Production systems while learning, not passive tutorials
-- **Systems-first architecture** — Comprehensive ecosystems, not isolated features
-- **Quality standards** — Consistency across complexity, production-grade deployment, iterative refinement
-- **AI as force multiplier** — Use AI for content/documentation; personal execution for differentiation
-- **Vertical integration** — Own artist brand, label, distribution tech, audio tools
+• classifyTask
+• retrieve
+• search
+• assembleContext
+• validateSources
+• detectContradictions
+• estimateTokens
 
----
+It also includes search-index rebuilding. Phase 2 was reported as
+passing its checks; subsequent phases are separate work and are not
+represented here as completed.
 
-## 🔗 Connect
+XYP3RN Prompt Knowledge System
 
-- **GitHub:** [@BLGofficial](https://github.com/BLGofficial)
-- **Email:** blagovestblg@gmail.com
-- **Music (X3LIUS):** [Spotify](https://open.spotify.com) • [Apple Music](https://music.apple.com) • [SoundCloud](https://soundcloud.com)
-- **XYP3RN Records:** [xyp3rn.com](https://xyp3rn.com)
-- **TRACE Plugin:** [xyp3rn.com/trace](https://xyp3rn.com/trace)
+A structured system for ingesting, organizing, retrieving, and
+versioning reusable prompt assets.
 
----
+Focus areas:
+
+• Canonical prompt libraries and prompt variants.
+• Metadata, tagging, and categorization.
+• Reusable prompt architectures
+and explicit variables.
+• Searchable knowledge collections and
+controlled ingestion.
+• Separation of source material, canonical
+knowledge, working notes, and generated outputs.
+
+AI and Agent Research
+
+Research and development across agent orchestration, tool calling, model
+routing, local inference, evaluation, memory, retrieval, and AI systems
+that interact with creative software.
+
+Music Technology and Audio Products
+
+V3LTRONEX
+
+A flagship all-in-one vocal processing plugin developed under XYP3RN
+Tech.
+
+• Integrated professional vocal-processing workflow.
+• Advanced processing and signal-flow architecture.
+• Product benchmark: VocalRig, with the objective of exceeding its
+capabilities.
+• Interface requirement: official XYP3RN logo signature.
+
+Trademark and domain clearance are separate verification requirements.
+
+Multi-DAW Foundation
+
+A DAW-independent integration architecture built around a shared core
+and host-specific adapters.
+
+• First production adapter: FL Studio 2025.
+• Potential secondary test integration: REAPER.
+• Host-specific behavior is isolated behind adapter boundaries.
+
+The architecture is intended to support automation and intelligent
+workflows without coupling the entire system to one DAW.
+
+Music Video Director AI
+
+A web-based creative system for generating structured music-video
+production prompts from:
+
+• Audio.
+• Lyrics.
+• Audio plus lyrics.
+
+The intended workflow combines audio understanding, lyric
+interpretation, narrative development, visual direction, scene design,
+and cinematography.
+
+Wider Audio R&D
+
+Research and product concepts include AI-assisted DAW agents, audio DSP,
+plugin interoperability, automated mixing and mastering, music
+information retrieval, voice-driven live DSP, and creative audio
+applications.
+
+Web Products and Creative Tools
+
+Browser-Based Visual Website Editor
+
+A no-code, in-browser editing concept for visually modifying website
+elements.
+
+Planned interaction model:
+
+• Select elements through hover and click. -
+Edit through a floating contextual panel.
+• Adjust color, typography,
+spacing, and shadows.
+• Compare before/after states.
+• Reset changes. -
+Explore a future marketplace distribution model.
+
+XYP3RN Digital Products
+
+The broader product direction includes web applications, creative
+utilities, music-production resources, prompt libraries, plugins,
+presets, and digital music products.
+
+HyperionSound
+
+A music and creative brand founded in 2023, connected to the wider
+X3LIUS and XYP3RN ecosystem.
+
+The broader concept includes artist-centered content, digital products,
+merchandise, production resources, and creative experiences.
+
+────────
+
+Music — X3LIUS
+
+X3LIUS is my artist identity as a rapper, songwriter, producer,
+mixing engineer, and mastering engineer.
+
+My work spans hip-hop and contemporary production, with an emphasis on
+delivery, identity, rhythm, atmosphere, and deliberate sound design.
+
+Selected Discography
+
+Release            Year Format
+
+────────
+
+Pure Gold        2020 Album
+Limitless        2021 Album
+Sol Invictus     2023 6-track EP
+
+The catalog also includes singles and collaborations released from 2019
+onward, including Replay, Low Life, Project X, No Limit, New
+Beginning, Lost in the Ether, Kingshit, Greatness, Flow of
+Fire, Adrenaline, Immortel, One Shot, Flawless (BEZUPRECHEN),
+and Hyped (Remastered).
+
+The international collaboration Assault features Wowa331 (Germany) and
+Yinte (UK).
+
+Production and Engineering
+
+• Songwriting, arrangement, and vocal performance.
+• Music production and sound design.
+• Vocal recording and processing.
+• Mixing, mastering, and technical quality control.
+• Artist-DNA development and structured music-generation workflows.
+• Music metadata, release coordination, and catalog administration.
+
+The professional catalog is managed with music identifiers and
+distribution metadata, including ISRC and UPC records.
+
+Historical reach includes listeners in 106 countries by the end of
+2023. This is a historical milestone, not a live audience metric.
+
+Music Platforms
+
+Spotify · Apple
+Music · SoundCloud ·
+Deezer · TIDAL · Amazon
+Music
+
+────────
+
+Business and Creative Ecosystem
+
+────────
+
+Entity                              Role
+
+────────
+
+XYP3RN                          Technology, music-business, product
+development, and
+intellectual-property ecosystem.
+
+XYP3RN Tech                     Technology and software product
+development.
+
+X3LIUS                          Artist identity and music catalog.
+
+HyperionSound                   Music and creative brand.
+
+UpDown                          Recording studio and hip-hop crew co-founded in 2016 with R’dista.
+
+XYP3RN was established as a label in 2024. Its wider direction includes
+music technology, creative software, digital products, catalog
+infrastructure, rights management, and potential Web3 integration.
+
+────────
+
+Working Principles
+
+Build with precision. Architect for scale. Validate before shipping.
+
+• Evidence over assumptions — distinguish verified facts,
+inference, and proposals.
+• Systems over isolated features — design coherent architectures
+and reusable components.
+• Execution over presentation — prioritize working deliverables
+over impressive descriptions.
+• Ownership and continuity — preserve established names, assets,
+decisions, and provenance.
+• No silent changes — use versioning, migrations, reversible
+operations, and explicit authorization.
+• Production-minded engineering — define interfaces, security
+boundaries, validation, and failure handling.
+• Creative integrity — preserve the intent and identity behind
+each artistic project.
+• Minimal unnecessary complexity — use the simplest architecture
+that meets the real requirements.
+
+────────
+
+Connect
+
+• GitHub: @BLGofficial
+• XYP3RN: xyp3rn.com
+• Spotify: X3LIUS on Spotify
+• Apple Music: Apple Music
+• SoundCloud: SoundCloud
+
+────────
 
 <div align="center">
 
-**Always learning. Always building. Always shipping.**
+Research deeply. Build deliberately. Create without boundaries.
+
+Blagovest Kisov · X3LIUS · XYP3RN
 
 </div>
